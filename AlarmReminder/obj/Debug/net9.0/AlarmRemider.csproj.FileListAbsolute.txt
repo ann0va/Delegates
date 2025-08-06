@@ -1,0 +1,14 @@
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.GeneratedMSBuildEditorConfig.editorconfig
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.AssemblyInfoInputs.cache
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.AssemblyInfo.cs
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.csproj.CoreCompileInputs.cache
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/bin/Debug/net9.0/AlarmRemider
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/bin/Debug/net9.0/AlarmRemider.deps.json
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/bin/Debug/net9.0/AlarmRemider.runtimeconfig.json
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/bin/Debug/net9.0/AlarmRemider.dll
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/bin/Debug/net9.0/AlarmRemider.pdb
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.dll
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/refint/AlarmRemider.dll
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.pdb
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/AlarmRemider.genruntimeconfig.cache
+/home/ann0va/RiderProjects/AllarmRemider/AlarmRemider/obj/Debug/net9.0/ref/AlarmRemider.dll
